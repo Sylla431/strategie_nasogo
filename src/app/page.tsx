@@ -74,8 +74,8 @@ const services = [
     slug: "journal-de-trading",
     description: "Une application pour ordinateur qui réunit votre journal de trading et le backtest : documentez vos trades, vos stratégies et vos émotions, rejouez le marché et testez vos stratégies pour mesurer objectivement vos performances.",
     cover: "/images/SERVICES 02.jpg",
-    price: 10000,
-    featured: false,
+    price: 50000,
+    featured: true,
     available: true,
     downloads: [
       { label: "Télécharger pour Windows", href: "/api/downloads/tradingsmart/windows" },

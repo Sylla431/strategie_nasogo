@@ -155,7 +155,7 @@
     "semantic_hash": "f7794f39f1771495c3e9eb7049b65e3b"
   },
   "src/app/api/students/route.ts": {
-    "mtime": 1788865373.4351687,
+    "mtime": 1789042460.3849077,
     "ast_hash": "d5f425a6770a19251a95e8922ceb3cb2",
     "semantic_hash": "d5f425a6770a19251a95e8922ceb3cb2"
   },
@@ -245,8 +245,8 @@
     "semantic_hash": "67b4e5cc92d0867abd6c66b7defa9c93"
   },
   "src/app/page.tsx": {
-    "mtime": 1788865601.9557672,
-    "ast_hash": "15ca8943454ba4e98ab162bdc7852f82",
+    "mtime": 1795451757.069348,
+    "ast_hash": "d5dfd886a574a47aa088fb8eb907ac23",
     "semantic_hash": ""
   },
   "src/app/payment/cancel/page.tsx": {
@@ -280,8 +280,8 @@
     "semantic_hash": "50168941c1e1321f959fc425fbcfaac6"
   },
   "src/components/ServiceCard.tsx": {
-    "mtime": 1784457103.4830968,
-    "ast_hash": "6ba580b9d1664e01c39ac6a8384a1ff1",
+    "mtime": 1795451761.4312007,
+    "ast_hash": "4c5571f2e61eb12e8e15451ae831421e",
     "semantic_hash": ""
   },
   "src/components/admin/AdminDashboard.tsx": {
@@ -2037,6 +2037,16 @@
   "src/components/SiteHeader.tsx": {
     "mtime": 1788634053.3222537,
     "ast_hash": "68eb65131b4cc489440658cf7e39b1c6",
+    "semantic_hash": ""
+  },
+  "src/app/api/downloads/tradingsmart/[platform]/route.ts": {
+    "mtime": 1795451754.931612,
+    "ast_hash": "607601754d14dbd617d6a45601374b80",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-11-17-application-mobile-communaute-design.md": {
+    "mtime": 1794943613.1891224,
+    "ast_hash": "d6079ac034900186f8ad2fefd9dd8d64",
     "semantic_hash": ""
   }
 }
