@@ -7,6 +7,7 @@ import type { FormEvent } from "react";
 import { useEffect, useMemo, useState } from "react";
 import { supabase } from "@/lib/supabaseClient";
 import SiteHeader from "@/components/SiteHeader";
+import VimeoPlayer from "@/components/VimeoPlayer";
 
 type Countdown = {
   days: number;
@@ -742,13 +743,15 @@ Nasongon n&apos;est pas une promesse, c&apos;est une méthode. Une approche réa
               Agrandir
             </button>
             <div className="relative w-full aspect-[16/9] sm:aspect-video">
-              <iframe
-                className="absolute inset-0 h-full w-full rounded-2xl"
-                  src="https://player.vimeo.com/video/1147397571?title=0&byline=0&portrait=0"
-                  title="Stratégie Nasongon"
-                  allow="autoplay; fullscreen; picture-in-picture"
-                  allowFullScreen
-                />
+              <VimeoPlayer
+                videoId="1147397571"
+                title="Stratégie Nasongon"
+                endScreen={
+                  <Link href="#checkout" className="button-primary">
+                    🚀 Rejoindre le programme
+                  </Link>
+                }
+              />
             </div>
           </div>
         </section>
@@ -772,12 +775,18 @@ Nasongon n&apos;est pas une promesse, c&apos;est une méthode. Une approche réa
                 Fermer
               </button>
               <div className="relative w-full h-[80vh]">
-                <iframe
-                  className="absolute inset-0 h-full w-full rounded-2xl"
-                  src="https://player.vimeo.com/video/1147397571?title=0&byline=0&portrait=0"
+                <VimeoPlayer
+                  videoId="1147397571"
                   title="Stratégie Nasongon"
-                  allow="autoplay; fullscreen; picture-in-picture"
-                  allowFullScreen
+                  endScreen={
+                    <Link
+                      href="#checkout"
+                      className="button-primary"
+                      onClick={() => setVideoZoomOpen(false)}
+                    >
+                      🚀 Rejoindre le programme
+                    </Link>
+                  }
                 />
               </div>
             </div>
